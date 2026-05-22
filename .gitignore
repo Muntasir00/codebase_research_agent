@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+# Environment variables
+.env
+
+repo_cache/
+# Keep example env file
+!.env.example
+
+# Docker
+.docker/
+docker-compose.override.yml
+
+# PostgreSQL / database dumps
+*.sql
+*.dump
+*.backup
+
+# Repo cache / cloned repositories
+repo_cache/
+repositories/
+cloned_repos/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Testing / coverage
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+.nox/
+
+# MyPy / Ruff / lint cache
+.mypy_cache/
+.ruff_cache/
+.pyre/
+
+# Node, if later frontend is added
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/

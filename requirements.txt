@@ -1,0 +1,7 @@
+Django>=5.0,<6.0
+djangorestframework>=3.15.0
+python-dotenv>=1.0.1
+google-genai>=1.0.0
+GitPython>=3.1.43
+psycopg[binary]>=3.2.0
+gunicorn>=22.0.0
