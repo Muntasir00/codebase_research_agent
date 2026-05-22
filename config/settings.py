@@ -83,9 +83,9 @@ DATABASES = {
 }
 
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash-lite")
 REPO_STORAGE_PATH = os.getenv("REPO_STORAGE_PATH", str(BASE_DIR / "repositories"))
-MAX_AGENT_STEPS = int(os.getenv("MAX_AGENT_STEPS", "8"))
+MAX_AGENT_STEPS = int(os.getenv("MAX_AGENT_STEPS", "3"))
 MAX_FILE_CHARS = int(os.getenv("MAX_FILE_CHARS", "12000"))
 
 # Password validation
